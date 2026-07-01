@@ -1,0 +1,228 @@
+body{
+    background: #f2f2f2;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+header .nav{
+    min-height: 80px;
+    overflow: hidden;
+    background: #fff;
+}
+
+header .logo h2,
+header .logo p{
+    font-size: 16px;
+    display: inline-block;
+}
+
+header .logo .icono{
+    color: #bfbfbf;    
+}
+
+header .logo svg{
+    width: 20px;
+    height: 20px;
+}
+
+header .log p{
+    color: #777777;
+}
+
+header .menu .c1 {background: #3da5e2;}
+header .menu .c2 {background: #005385;}
+header .menu .c3 {background: #003855;}
+
+header .menu .c1:hover {background: #1da0ef;}
+header .menu .c2:hover {background: #00426a;}
+header .menu .c3:hover {background: #002d44;} 
+
+header .menu{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center; 
+}
+
+header .menu a{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 0 20px;
+    height: 80px;
+    color: #001049;
+    text-decoration: none;
+}
+/*MAIN*/
+/*PORTAFOLIO*/
+
+.portafolio{
+    border-top: 5px solid #3da5e2;
+    background: #fff;
+}
+
+.portafolio .titulo{
+    color: #3da5e2;
+    font-family: 'Assistant', sans-serif;
+    font-weight: 300;
+}
+
+.portafolio .galeria .contenedor-imagen{
+    max-height: 180px;
+    overflow: hidden;
+}
+
+.portafolio .galeria .contenedor-imagen a{
+    background: #3da5e2;
+    display: inline-block;
+}
+
+.portafolio .galeria .contenedor-imagen:hover img{
+    opacity: .3;
+}
+
+.carousel-control-prev,
+.carousel-control-next{
+    width: 50px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color: #3da5e2;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+/*Slider*/
+
+.carousel-indicators [data-bs-target]{
+    width: 50px;
+    height: 8px;           
+    border-radius: 20px;
+    background-color: #ffffff;
+    opacity: .5;
+    margin: 0 5px;
+    border: none;
+}
+
+.carousel-indicators .active{
+    background-color: #001867c2;
+    opacity: 1;
+}
+
+/*Ventana Modal*/
+
+.modal-dialog{
+    max-width: 1000px;
+}
+
+/*Acerca de*/
+
+.acerca-de .foto .nombre{
+    color: #545454;
+    font-weight: 300;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.acerca-de .info .titulo{
+    color: #005385;
+    font-family: 'Assistant', sans-serif;
+    font-weight: 300;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.acerca-de .info .label{
+    font-size: 10px;
+    font-weight: 600;
+    color: #005385;
+    margin-bottom: 10px;
+}
+
+.acerca-de .info .progress{
+    background: #005385;
+    border-radius: 0;
+    height: 25px;
+}
+
+.acerca-de .info .progress .progress-bar{
+    background: #3da5e2;
+    line-height: 25px;
+    padding-left: 20px;
+}
+
+/*Contacto*/
+
+.contacto{
+    border-top: 1px solid #cbcbcb;
+    border-bottom: 1px solid #cbcbcb;
+}
+
+.contacto .titulo{
+    color: #003855;
+    font-family: 'Assistant', sans-serif;
+    font-weight: 300;
+    font-size: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.contacto .fomulario input[type="email"],
+.contacto .formulario textarea{
+    padding: 15px;
+    border: none;
+    font-family: 'Assistant', sans-serif;
+}
+
+.contacto .formulario textarea{
+    height: 150px;
+    min-height: 150px;
+    max-height: 250px;
+}
+
+.contacto .formulario .boton{
+    background: #3da5e2;
+    border: none;
+    padding: 7px 30px;
+    color: #fff;
+    font-family: 'Assistant', sans-serif;
+    cursor: pointer;
+    width: auto;
+    border-radius: 3px;
+}
+
+.contacto .formulario .boton:hover{
+    background: #1da0ef;    
+}
+
+/*footer*/
+
+.redes-sociales{
+    padding: 40px 0;
+    margin-bottom: 40px;
+}
+
+.redes-sociales .icono{
+    width: 100px;
+    height: 100px;
+    color: #fff;
+    background: #cbcbcb;
+    display: inline-block;
+    margin: 0px 20px;
+    text-decoration: none;
+    border-radius: 100px;
+    transition: all .3s ease;
+}
+
+.redes-sociales .icono svg{
+    width: 40px;
+    height: 40px;
+}
+
+.redes-sociales .twitter{background: #1da1f2;}
+.redes-sociales .instagram{background: #833ab4;}
+.redes-sociales .facebook{background: #3b5998;}
